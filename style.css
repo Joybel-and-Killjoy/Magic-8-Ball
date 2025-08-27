@@ -1,0 +1,35 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0px;
+}
+
+button {
+    background-color: rgb(208, 208, 244);
+    border: 1px solid rgb(250, 223, 232);
+    border-radius: 3px;
+    cursor: pointer;
+    margin: 8px;
+    height: 20px;
+    width: 75px;
+}
+
+button:hover {
+    box-shadow: 0px 0px 15px pink;
+    height: 25px;
+    width: 80px;
+}
+
+.main-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.questionBox {
+    width: 300px;
+    height: 50px;
+    border-radius: 5px;
+    border: 2px solid rgb(195, 195, 251);
+}
